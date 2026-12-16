@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "gadgetmod",
+    "name": "Gadget Mod",
+    "description": "iPhone, Samsung S24 Ultra, Wi-Fi routerlar va Mer Toji.",
+    "version": "1.0.0",
+    "mcversion": "1.12.2",
+    "authorList": [
+      "You"
+    ]
+  }
+]
