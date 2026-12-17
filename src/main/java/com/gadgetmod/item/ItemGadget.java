@@ -33,7 +33,7 @@ public class ItemGadget extends Item {
         this.level = level;
         this.info = info;
         setRegistryName(GadgetMod.MODID, name);
-        setUnlocalizedName(name);
+        setTranslationKey(name);
         setCreativeTab(GadgetMod.TAB);
         setMaxStackSize(1);
     }

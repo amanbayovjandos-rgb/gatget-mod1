@@ -14,7 +14,7 @@ public class GadgetMod {
 
     public static final CreativeTabs TAB = new CreativeTabs(MODID) {
         @Override
-        public ItemStack getTabIconItem() {
+        public ItemStack createIcon() {
             if (ModItems.ICON != null) {
                 return new ItemStack(ModItems.ICON);
             }

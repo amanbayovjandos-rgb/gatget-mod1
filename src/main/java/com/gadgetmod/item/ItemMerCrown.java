@@ -20,7 +20,7 @@ public class ItemMerCrown extends ItemArmor {
     public ItemMerCrown(String name, ItemArmor.ArmorMaterial material) {
         super(material, 0, EntityEquipmentSlot.HEAD);
         setRegistryName(GadgetMod.MODID, name);
-        setUnlocalizedName(name);
+        setTranslationKey(name);
         setCreativeTab(GadgetMod.TAB);
     }
 
